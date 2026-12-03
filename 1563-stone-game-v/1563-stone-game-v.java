@@ -1,32 +1,62 @@
 class Solution {
-    public int largestInteger(int[] nums, int k) {
-        int[] freq = new int[51];
+    int[][] dp;
+    int[] prefix;
+    int[] a;
 
-        for (int x : nums) {
-            freq[x]++;
+    int solve(int l, int r) {
+        if (l >= r)
+            return 0;
+
+        if (dp[l][r] != -1)
+            return dp[l][r];
+
+        int ans = 0;
+        int leftSum = 0;
+        int rightSum = prefix[r + 1] - prefix[l];
+
+        for (int k = l; k < r; ++k) {
+            leftSum += a[k];
+            rightSum -= a[k];
+
+            if (leftSum < rightSum) {
+                if (ans >= 2 * leftSum)
+                    continue;
+
+                ans = Math.max(ans, leftSum + solve(l, k));
+            }
+            else if (leftSum > rightSum) {
+                if (ans >= 2 * rightSum)
+                    break;
+
+                ans = Math.max(ans, rightSum + solve(k + 1, r));
+            }
+            else {
+                ans = Math.max(ans,
+                    Math.max(
+                        leftSum + solve(l, k),
+                        rightSum + solve(k + 1, r)
+                    )
+                );
+            }
         }
 
-        int res = -1;
-        int n = nums.length;
+        return dp[l][r] = ans;
+    }
 
-        for (int i = 0; i < n; i++) {
+    public int stoneGameV(int[] stoneValue) {
+        a = stoneValue;
+        int n = a.length;
 
-            if (k == n) {
-                res = Math.max(res, nums[i]);
-            }
+        prefix = new int[n + 1];
 
-            else if (freq[nums[i]] == 1) {
+        for (int i = 0; i < n; ++i)
+            prefix[i + 1] = prefix[i] + a[i];
 
-                if (k == 1) {
-                    res = Math.max(res, nums[i]);
-                }
+        dp = new int[n][n];
 
-                else if (i == 0 || i == n - 1) {
-                    res = Math.max(res, nums[i]);
-                }
-            }
-        }
+        for (int[] row : dp)
+            Arrays.fill(row, -1);
 
-        return res;
+        return solve(0, n - 1);
     }
 }
