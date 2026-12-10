@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0258-add-digits) |
 | [0441-arranging-coins](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -850,6 +851,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0231-power-of-two) |
 | [0645-set-mismatch](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0645-set-mismatch) |
 | [1386-cinema-seat-allocation](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1386-cinema-seat-allocation) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2206-divide-array-into-equal-pairs) |
@@ -930,6 +932,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0509-fibonacci-number) |
