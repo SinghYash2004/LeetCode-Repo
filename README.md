@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0781-rabbits-in-forest](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0781-rabbits-in-forest) |
 | [0835-image-overlap](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0835-image-overlap) |
+| [0848-shifting-letters](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0848-shifting-letters) |
 | [0875-koko-eating-bananas](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0896-monotonic-array) |
@@ -504,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0848-shifting-letters) |
 | [0930-binary-subarrays-with-sum](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1004-max-consecutive-ones-iii) |
 | [1140-stone-game-ii](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1140-stone-game-ii) |
@@ -621,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0796-rotate-string) |
+| [0848-shifting-letters](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0940-distinct-subsequences-ii) |
