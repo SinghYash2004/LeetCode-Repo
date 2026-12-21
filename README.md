@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2235-add-two-integers](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2409-count-days-spent-together) |
+| [2469-convert-the-temperature](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2469-convert-the-temperature) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
