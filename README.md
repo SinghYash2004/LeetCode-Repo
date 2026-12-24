@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0209-minimum-size-subarray-sum) |
+| [0222-count-complete-tree-nodes](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0349-intersection-of-two-arrays) |
@@ -889,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0136-single-number) |
+| [0222-count-complete-tree-nodes](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0645-set-mismatch) |
@@ -1106,6 +1108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0222-count-complete-tree-nodes) |
 | [0404-sum-of-left-leaves](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -1123,6 +1126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0222-count-complete-tree-nodes) |
 | [0404-sum-of-left-leaves](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
