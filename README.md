@@ -839,6 +839,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0617-merge-two-binary-trees](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0617-merge-two-binary-trees) |
 | [1096-brace-expansion-ii](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1096-brace-expansion-ii) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -889,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0617-merge-two-binary-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2685-count-the-number-of-complete-components) |
@@ -1121,6 +1123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0617-merge-two-binary-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -1141,6 +1144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/0617-merge-two-binary-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SinghYash2004/LeetCode-Repo/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
 |  |
